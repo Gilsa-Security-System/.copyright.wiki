@@ -8,7 +8,7 @@ Kickstart your child's English learning before they even start going to school. 
 
 Does your app include third-party analytics? No our app don't get and analyze any data
 
-Does your app include third-party advertising? we use google admob but now all the ads in the program have been removed
+Does your app include third-party advertising? we use google admob and google set ads for kids
 
 Will the data be shared with any third parties? No our app don't get and share any data
 
